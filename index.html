@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>lab5</title>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<h2>Знак зодиака</h2>
+
+Дата рождения:
+<input type="date" id="birth">
+<button onclick="getZodiac()">Определить</button>
+<br><br> 
+Результат:
+<input type="text" id="zodiac">
+
+<hr>
+
+<h2>Сотрудники</h2>
+
+<div id="employees"></div>
+
+<button onclick="createEmployees()">Создать форму</button>
+<button onclick="calculateContracts()">Рассчитать</button>
+
+<br><br>
+
+Год для поиска:
+<input type="number" id="yearSearch">
+<button onclick="findByYear()">Найти</button>
+
+<h3>Результат:</h3>
+<div id="result"></div>
+
+</body>
+</html>
